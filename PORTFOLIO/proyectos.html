@@ -1,0 +1,150 @@
+<!-- <!DOCTYPE html>: le avisa al navegador que el documento es HTML5 -->
+<!DOCTYPE html>
+
+<!-- <html>: etiqueta que envuelve toda la pagina. lang="es" indica el idioma -->
+<html lang="es">
+
+    <!-- <head>: datos de la pagina que NO se ven en pantalla -->
+    <head>
+        <!-- <meta charset>: permite usar acentos y la letra ñ -->
+        <meta charset="UTF-8">
+
+        <!-- <meta viewport>: hace que la pagina se adapte al ancho del celular -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- <title>: el texto que aparece en la pestaña del navegador -->
+        <title>Portfolio Marquez Bruno - Proyectos</title>
+
+        <!-- <link>: conecta la hoja de estilos de Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
+    <!-- <body>: todo el contenido que SI se ve en pantalla -->
+    <body>
+
+        <!-- ================= NAVBAR ================= -->
+        <!-- <nav>: barra de navegacion. sticky-top la deja fija arriba al bajar -->
+        <nav class="navbar bg-dark sticky-top" data-bs-theme="dark">
+            <div class="container">
+
+                <!-- <a>: un enlace. Este lleva al inicio -->
+                <a class="navbar-brand" href="index.html">Bruno Marquez</a>
+
+                <!-- <button>: boton hamburguesa. data-bs-toggle le dice a Bootstrap que abra el menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- ================= MENU LATERAL ================= -->
+        <!-- offcanvas: panel de Bootstrap que se desliza desde el costado -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="menuLateral">
+
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Menú</h5>
+                <!-- data-bs-dismiss: cierra el panel -->
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <!-- <ul>: lista sin numeros. <li>: cada item de la lista -->
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- active: marca la pagina en la que estoy parado -->
+                        <a class="nav-link active" href="proyectos.html">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- ================= PROYECTOS ================= -->
+        <!-- <section>: agrupa un tema de la pagina. py-5 = espacio arriba y abajo -->
+        <section class="py-5">
+            <div class="container">
+
+                <!-- <h1>: titulo principal de esta pagina -->
+                <h1 class="mb-2">Mis proyectos</h1>
+
+                <!-- <p>: parrafo de texto -->
+                <p class="text-secondary mb-4">
+                    Trabajos personales y académicos en los que participé.
+                </p>
+
+                <!-- <div class="row">: fila. Adentro van las columnas -->
+                <div class="row">
+
+                    <!-- Proyecto 1
+                         col-md-6 = 2 por fila en tablet, col-lg-4 = 3 por fila en PC -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+
+                        <!-- card: tarjeta con borde. h-100 hace que todas midan lo mismo de alto -->
+                        <div class="card h-100">
+
+                            <!-- <img>: imagen. card-img-top la pega arriba de la tarjeta -->
+                            <img src="img/proyecto1.jpg" class="card-img-top" alt="Captura del proyecto 1">
+
+                            <!-- card-body: el contenido de adentro de la tarjeta -->
+                            <div class="card-body">
+                                <!-- <h5>: titulo de la tarjeta -->
+                                <h5 class="card-title">Nombre del proyecto 1</h5>
+                                <p class="card-text">
+                                    Breve descripción de qué hace el proyecto y qué problema resuelve.
+                                </p>
+                                <!-- <small>: muestra el texto mas chico -->
+                                <p><small>HTML - CSS - Bootstrap</small></p>
+                                <!-- target="_blank": abre el enlace en una pestaña nueva -->
+                                <a href="https://github.com/tu-usuario/proyecto1" target="_blank" class="btn btn-primary btn-sm">Ver código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/proyecto2.jpg" class="card-img-top" alt="Captura del proyecto 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Nombre del proyecto 2</h5>
+                                <p class="card-text">
+                                    Breve descripción de qué hace el proyecto y qué problema resuelve.
+                                </p>
+                                <p><small>JavaScript - API REST</small></p>
+                                <a href="https://github.com/tu-usuario/proyecto2" target="_blank" class="btn btn-primary btn-sm">Ver código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card h-100">
+                            <img src="img/proyecto3.jpg" class="card-img-top" alt="Captura del proyecto 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Nombre del proyecto 3</h5>
+                                <p class="card-text">
+                                    Breve descripción de qué hace el proyecto y qué problema resuelve.
+                                </p>
+                                <p><small>Python - MySQL</small></p>
+                                <a href="https://github.com/tu-usuario/proyecto3" target="_blank" class="btn btn-primary btn-sm">Ver código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Enlace con clase btn: se ve como un boton -->
+                <a href="https://github.com/tu-usuario" target="_blank" class="btn btn-outline-secondary">Ver todo mi GitHub</a>
+            </div>
+        </section>
+
+        <!-- <script>: codigo JavaScript de Bootstrap. Sin esto el boton hamburguesa no abre -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>

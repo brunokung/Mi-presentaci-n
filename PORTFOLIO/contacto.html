@@ -1,0 +1,161 @@
+<!-- <!DOCTYPE html>: le avisa al navegador que el documento es HTML5 -->
+<!DOCTYPE html>
+
+<!-- <html>: etiqueta que envuelve toda la pagina. lang="es" indica el idioma -->
+<html lang="es">
+
+    <!-- <head>: datos de la pagina que NO se ven en pantalla -->
+    <head>
+        <!-- <meta charset>: permite usar acentos y la letra ñ -->
+        <meta charset="UTF-8">
+
+        <!-- <meta viewport>: hace que la pagina se adapte al ancho del celular -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- <title>: el texto que aparece en la pestaña del navegador -->
+        <title>Portfolio Marquez Bruno - Contacto</title>
+
+        <!-- <link>: conecta la hoja de estilos de Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Bootstrap Icons: los logos que van adentro de los botones -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    </head>
+
+    <!-- <body>: todo el contenido que SI se ve en pantalla -->
+    <body>
+
+        <!-- ================= NAVBAR ================= -->
+        <!-- <nav>: barra de navegacion. sticky-top la deja fija arriba al bajar -->
+        <nav class="navbar bg-dark sticky-top" data-bs-theme="dark">
+            <div class="container">
+
+                <!-- <a>: un enlace. Este lleva al inicio -->
+                <a class="navbar-brand" href="index.html">Bruno Marquez</a>
+
+                <!-- <button>: boton hamburguesa. data-bs-toggle le dice a Bootstrap que abra el menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- ================= MENU LATERAL ================= -->
+        <!-- offcanvas: panel de Bootstrap que se desliza desde el costado -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="menuLateral">
+
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Menú</h5>
+                <!-- data-bs-dismiss: cierra el panel -->
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <!-- <ul>: lista sin numeros. <li>: cada item de la lista -->
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="proyectos.html">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- active: marca la pagina en la que estoy parado -->
+                        <a class="nav-link active" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- ================= CONTACTO ================= -->
+        <!-- <section>: agrupa un tema de la pagina. py-5 = espacio arriba y abajo -->
+        <section class="py-5">
+            <div class="container">
+
+                <!-- <h1>: titulo principal de esta pagina -->
+                <h1 class="mb-4">Contacto</h1>
+
+                <!-- <div class="row">: fila. Adentro van las columnas -->
+                <div class="row">
+
+                    <!-- col-lg-5: ocupa 5 de las 12 columnas en pantalla grande -->
+                    <div class="col-lg-5">
+                        <!-- <p>: parrafo de texto -->
+                        <p>
+                            Si tenés un proyecto en mente o una propuesta laboral, escribime y
+                            te respondo a la brevedad.
+                        </p>
+
+                        <!-- <strong>: pone el texto en negrita -->
+                        <p><strong>Email:</strong> brunito.marquez05@gmail.com</p>
+                        <p><strong>Teléfono:</strong> +54 3472-591820</p>
+                        <p><strong>Ubicación:</strong> Leones, Córdoba</p>
+
+                        <!-- Botones para contactarme directo.
+                             d-grid + gap-2 los apila uno abajo del otro, a todo el ancho -->
+                        <div class="d-grid gap-2 mt-4">
+
+                            <!-- wa.me abre el chat de WhatsApp con mi numero ya cargado -->
+                            <a href="https://wa.me/5493472591820" target="_blank" class="btn btn-success btn-lg">
+                                <i class="bi bi-whatsapp"></i> WhatsApp
+                            </a>
+
+                            <a href="https://github.com/tu-usuario" target="_blank" class="btn btn-dark btn-lg">
+                                <i class="bi bi-github"></i> GitHub
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" class="btn btn-primary btn-lg">
+                                <i class="bi bi-linkedin"></i> LinkedIn
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- col-lg-7: las 7 columnas que sobran. 5 + 7 = 12 -->
+                    <div class="col-lg-7">
+
+                        <!--
+                            Para que el formulario envíe los datos de verdad hace falta un
+                            servicio externo (por ejemplo Formspree) o un back-end.
+                            Se cambia el action por la URL correspondiente.
+                        -->
+
+                        <!-- <form>: formulario. action = a donde se mandan los datos -->
+                        <form action="#" method="post">
+
+                            <!-- mb-3: separacion abajo de cada campo -->
+                            <div class="mb-3">
+                                <!-- <label>: el nombre del campo. for="nombre" lo une al input de abajo -->
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <!-- <input>: casillero para escribir. required = no se puede dejar vacio -->
+                                <input type="text" class="form-control" id="nombre" name="nombre" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <!-- type="email": el navegador controla que sea un correo valido -->
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <!-- <textarea>: casillero grande, de varias lineas. rows = cuantas -->
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                            </div>
+
+                            <!-- <button type="submit">: envia el formulario -->
+                            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- <script>: codigo JavaScript de Bootstrap. Sin esto el boton hamburguesa no abre -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>
